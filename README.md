@@ -43,7 +43,7 @@
 <h1>Privacy Policy for Prime Forex Signals</h1>
 <p>Last Updated: <strong>January 2025</strong></p>
 
-<p>Welcome to <strong>Prime Forex Signals</strong> (“App”, “we”, “our”, or “us”).  
+<p>Welcome to <strong>Prime Forex Signals</strong> 
 Your privacy is important to us. This Privacy Policy explains how we handle your information when you use our application.</p>
 
 <hr>
@@ -90,7 +90,7 @@ We still take measures to ensure the App remains safe and secure for all users.<
 
 <h2>7. Contact Us</h2>
 <p>If you have questions about this Privacy Policy, you can contact us at:</p>
-<p><strong>Email:</strong> support@primeforexsignals.com</p>
+<p><strong>Email:</strong> winwise4@gmail.com</p>
 
 <hr>
 
